@@ -85,7 +85,7 @@ The Dashboard allows you to start dedicated extensions that will make use of the
 * **DAQ_Logger_module** : This module lets you log data from one or many detectors defined in the dashboard. You can log data
   in a binary hierarchical hdf5 file or towards a sql database
 * **DAQ_Scan_module** : This module lets you configure automated data acquisition from one or many detectors defined
-  in the dashboard as a function or one or more actuators defined also in the dashboard.
+  in the dashboard as a function of one or more actuators defined also in the dashboard.
 
 and many others to simplify any application development.
 
